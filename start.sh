@@ -1,2 +1,2 @@
 #!/bin/sh
-make && ./bot
+make && ./bot "$@"
